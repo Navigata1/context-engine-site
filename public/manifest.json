@@ -1,26 +1,10 @@
 {
-  "name": "Context Engine — Persistent Agent Memory",
+  "name": "Context Engine",
   "short_name": "Context Engine",
-  "description": "The persistent memory backbone for autonomous agents by Island Development Crew.",
+  "description": "AgentPact memory layer \u2014 parked at an honest decision gate.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a0a0f",
-  "theme_color": "#06b6d4",
-  "icons": [
-    {
-      "src": "/icon-16.png",
-      "sizes": "16x16",
-      "type": "image/png"
-    },
-    {
-      "src": "/icon-32.png",
-      "sizes": "32x32",
-      "type": "image/png"
-    },
-    {
-      "src": "/apple-icon.png",
-      "sizes": "180x180",
-      "type": "image/png"
-    }
-  ]
+  "background_color": "#0C151D",
+  "theme_color": "#9D7BFF",
+  "icons": []
 }
